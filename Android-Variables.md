@@ -1,5 +1,3 @@
-##  Android Variables
-
 | Variable | Description |
 |----------|-------------|
 | name | display name |
